@@ -17,6 +17,8 @@ python3 scripts/validate_project_config.py config/projects/humanizer.local.json
 
 ## 历史文章查询 API：`inventory-v1`
 
+`keywords.page_targets` 可选，使用站内 canonical 路径映射到同一读者任务的词组数组。写作前先在完整库存定位这些已有页面并读正文；相同任务进入更新提案，不按近义词创建新 URL。核心工具词归属于工具页时，博客只提供有独立读者任务的解释或教程。该映射是编辑分工，不会自动改写文章，也不启用旧文覆盖接口。线上项目应只同步本次确认的关键词与范围字段，保留 `.local.json` 中实际 API、鉴权变量名、发布模式和配图设置。
+
 配置中的 `apis.history` 指向后端只读接口。请求必须使用配置的 `method`、`query` 和认证头；每次写作或发布前获取完整分页结果。响应至少如下：
 
 ```json
