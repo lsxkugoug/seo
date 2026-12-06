@@ -24,17 +24,25 @@
       "guaranteed ranking claims"
     ],
     "required_facts": [
-      "Verify current product behavior and policy before publishing a product claim."
+      "Verify current product behavior and policy before publishing a product claim.",
+      "The humanizer meaning / humanizer means / what is ai humanizer definition cluster belongs to /blog/what-is-ai-humanizer. Read and update that existing article rather than generating another definition article.",
+      "Core AI humanizer tool queries belong to the homepage. Blog articles must serve a distinct explanation, tutorial, comparison, or writing task instead of duplicating the tool landing page."
     ]
   },
   "keywords": {
     "primary": [
-      "ai humanizer",
-      "humanize ai text",
-      "how to humanize ai generated content",
-      "best ai humanizers"
+      "humanizer meaning",
+      "humanizer means",
+      "how to humanize ai generated content"
     ],
     "secondary": [
+      "what is ai humanizer",
+      "ai humanizer",
+      "humanize ai",
+      "humanizer ai",
+      "ai text humanizer",
+      "humanize ai text",
+      "best ai humanizers",
       "what makes text human and not ai",
       "does humanizing ai work",
       "why ai humanizers don't work",
@@ -69,7 +77,26 @@
       "streamlit ai humanizer",
       "competitor-brand navigational queries",
       "unsupported non-English humanizer queries"
-    ]
+    ],
+    "page_targets": {
+      "/blog/what-is-ai-humanizer": [
+        "humanizer meaning",
+        "humanizer means",
+        "what is ai humanizer"
+      ],
+      "/": [
+        "ai humanizer",
+        "humanize ai",
+        "humanizer ai",
+        "ai text humanizer",
+        "humanize ai text"
+      ],
+      "/blog/how-to-humanize-ai-text": [
+        "how to humanize ai generated content",
+        "best ways to humanize ai text",
+        "what is the best way to humanize ai text"
+      ]
+    }
   },
   "internal_link_policy": {
     "min_contextual_historical_links": 1,
@@ -126,9 +153,51 @@
       ],
       "orientation": "landscape",
       "require_unique_url": true,
-      "fallback": "block_publish",
+      "fallback": "keep_owned_placeholder_and_report",
       "art_direction": "humanizer_editorial",
-      "direction_guide": "references/blog-image-direction.md"
+      "direction_guide": "references/blog-image-direction.md",
+      "delivery": "publisher_async",
+      "pending_image": "https://www.humanizer.help/growth/_assets/editorial-cover.svg"
     }
+  },
+  "editorial_policy": {
+    "require_editorial_plan": true,
+    "categories": [
+      {
+        "slug": "ai-writing",
+        "name": "AI Writing",
+        "reader_task": "General AI writing, editing, detection explanations and tool decisions"
+      },
+      {
+        "slug": "education",
+        "name": "Education",
+        "reader_task": "Learning, teaching and research"
+      },
+      {
+        "slug": "business",
+        "name": "Business",
+        "reader_task": "Workplace and customer communication"
+      }
+    ],
+    "source_types": [
+      "evergreen",
+      "trend",
+      "product",
+      "competitor",
+      "user",
+      "search",
+      "existing_content"
+    ],
+    "content_types": [
+      "guide",
+      "diagnosis",
+      "comparison",
+      "case_study",
+      "template",
+      "explainer",
+      "checklist",
+      "opinion"
+    ],
+    "require_source_lineage": true
   }
 }

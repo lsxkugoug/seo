@@ -17,6 +17,8 @@ python3 scripts/validate_project_config.py config/projects/humanizer.local.json
 
 ## 历史文章查询 API：`inventory-v1`
 
+`keywords.page_targets` 可选，使用站内 canonical 路径映射到同一读者任务的词组数组。写作前先在完整库存定位这些已有页面并读正文；相同任务进入更新提案，不按近义词创建新 URL。核心工具词归属于工具页时，博客只提供有独立读者任务的解释或教程。该映射是编辑分工，不会自动改写文章，也不启用旧文覆盖接口。线上项目应只同步本次确认的关键词与范围字段，保留 `.local.json` 中实际 API、鉴权变量名、发布模式和配图设置。
+
 配置中的 `apis.history` 指向后端只读接口。请求必须使用配置的 `method`、`query` 和认证头；每次写作或发布前获取完整分页结果。响应至少如下：
 
 ```json
@@ -49,6 +51,8 @@ python3 scripts/validate_project_config.py config/projects/humanizer.local.json
 ```
 
 只有所有分页和四种状态均已对账，`coverage.status` 才能是 `complete`。查重候选必须读取相关正文；同时从 `live` 内容中挑选符合当前读者任务的历史链接，满足 `internal_link_policy.min_contextual_historical_links`。链接要真实、相关、已发布且使用描述性锚文本；不能承诺它必然提升排名。
+
+文章的可选 `article.editorial` 字段沿用 [执行链路](editorial-pipeline.md) 的结构。配置要求编辑计划时，该字段为必填；分类、来源类型、文章形式分别保存，配图读取同一份 brief。
 
 ## 自动发布 API：`publish-blog-v1`
 

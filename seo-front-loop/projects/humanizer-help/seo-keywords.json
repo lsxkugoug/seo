@@ -28,7 +28,9 @@
     "ai humanizer",
     "humanizer",
     "humanizer ai",
-    "ai text humanizer"
+    "ai text humanizer",
+    "humanize ai",
+    "humanize ai text"
   ],
   "excluded": [
     "humanization",
@@ -59,8 +61,10 @@
       "ai humanizer",
       "humanizer",
       "humanizer ai",
-      "ai text humanizer"
+      "ai text humanizer",
+      "humanize ai",
+      "humanize ai text"
     ]
   },
-  "notes": "2026-09-13 用户确认采用本轮筛选。目标只关注 GSC 搜索展示量、点击量和 CTR；注册/付费事件不作为当前前置条件，PostHog 仅作可选背景。优先检查既有定义文章的 meaning/means 词组，再研究是否有效、改善文本教程与提示词组；同意图近义词合并评估，不按词建页。secondary 中 essay 与 paraphrase 词组是条件候选，须先核实产品能力、现有页面及搜索意图；best 比较词组是后续候选，需真实比较测试，不是首轮执行项。首页核心词保留为长期方向，不授权改首页。excluded 表示本轮不主动优化，不是删词或永久禁止；其他竞品导航词、reddit/github/streamlit 平台意图、错拼、多语言、无限免费/免登录/具体字数承诺及检测绕过方向同样暂缓，除非新增证据并重新确认。cover letter、resume、poem 场景仅留后备，不列入本轮主动词组。目标国家、Semrush 数据库与 KD/Personal KD 列含义尚未确认，因此未把复制数值写成已验证指标。页面映射仅为候选承接关系，不是改站授权，也不替代未来实验冻结的查询集合。"
+  "notes": "2026-09-13 用户确认采用本轮筛选。目标只关注 GSC 搜索展示量、点击量和 CTR；注册/付费事件不作为当前前置条件，PostHog 仅作可选背景。优先检查既有定义文章的 meaning/means 词组，再研究是否有效、改善文本教程与提示词组；同意图近义词合并评估，不按词建页。secondary 中 essay 与 paraphrase 词组是条件候选，须先核实产品能力、现有页面及搜索意图；best 比较词组是后续候选，需真实比较测试，不是首轮执行项。首页核心词保留为长期方向，不授权改首页。excluded 表示本轮不主动优化，不是删词或永久禁止；其他竞品导航词、reddit/github/streamlit 平台意图、错拼、多语言、无限免费/免登录/具体字数承诺及检测绕过方向同样暂缓，除非新增证据并重新确认。cover letter、resume、poem 场景仅留后备，不列入本轮主动词组。目标国家、Semrush 数据库与 KD/Personal KD 列含义尚未确认，因此未把复制数值写成已验证指标。页面映射仅为候选承接关系，不是改站授权，也不替代未来实验冻结的查询集合。 2026-11-18 本轮用户明确授权修改现有定义文章与首页关键词文案，并同步 Blog Generator；此前“首页不授权”和“数据库未确认”仅描述旧轮次，不限制本轮授权。已实查 Semrush 美国桌面 2026-11-16 快照；meaning/means 继续由 /blog/what-is-ai-humanizer 承接，首页承接工具使用词，不为近义词新建文章。排名和流量为工具估算，不代表收益或真实访问。"
 }
